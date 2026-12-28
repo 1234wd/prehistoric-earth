@@ -1,0 +1,12 @@
+# Gradle / Loom local state
+.gradle/
+build/
+run/
+out/
+logs/
+loom-cache/
+
+# Local toolchains and caches (never committed)
+.toolchain/
+.gradle-home/
+jdks/

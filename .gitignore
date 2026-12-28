@@ -1,0 +1,40 @@
+# PREHISTORIC EARTH - repository protection rules.
+
+# Build outputs and local caches
+**/build/
+**/.gradle/
+**/.gradle-home/
+**/.toolchain/
+**/run/
+**/out/
+**/loom-cache/
+**/logs/
+
+# Minecraft / Mojang binaries and generated game code must never be committed.
+# Mod JARs and the Gradle wrapper JAR are handled explicitly.
+*.jar
+!mod/gradle/wrapper/gradle-wrapper.jar
+*.class
+*.nbt
+*.mca
+*.mcr
+*.mcc
+*.dat_old
+world/
+world_nether/
+world_the_end/
+**/decompiled/
+**/genSources/
+**/minecraft-sources/
+server.jar
+client.jar
+server.jar.*
+client.jar.*
+
+# Secrets / local environment
+.env
+.env.*
+*.pem
+*.p12
+*.jks
+*.keystore

@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "prehistoric_earth",
+	"version": "${version}",
+	"name": "PREHISTORIC EARTH",
+	"description": "A scientifically inspired Late Pleistocene / Last Glacial Maximum world-generation engine for the Minecraft Overworld. Dedicated server only; one fixed built-in default preset with no configuration.",
+	"authors": [
+		"PREHISTORIC EARTH project"
+	],
+	"contact": {
+		"homepage": "https://github.com/1234wd/prehistoric-earth",
+		"sources": "https://github.com/1234wd/prehistoric-earth",
+		"issues": "https://github.com/1234wd/prehistoric-earth/issues"
+	},
+	"license": "All-Rights-Reserved",
+	"environment": "server",
+	"entrypoints": {
+		"main": [
+			"com.prehistoricearth.PrehistoricEarth"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25"
+	}
+}
